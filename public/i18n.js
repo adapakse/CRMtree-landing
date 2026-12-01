@@ -290,6 +290,7 @@
     "faq": "FAQ",
     "contact": "Kontakt",
     "privacy": "Polityka prywatności",
+    "terms": "Regulamin",
     "copyright": "© 2026 CRMtree. Wszelkie prawa zastrzeżone."
   },
   "pricing": {
@@ -608,6 +609,7 @@
     "faq": "FAQ",
     "contact": "Contact",
     "privacy": "Privacy policy",
+    "terms": "Terms of service",
     "copyright": "© 2026 CRMtree. All rights reserved."
   },
   "pricing": {
@@ -926,6 +928,7 @@
     "faq": "FAQ",
     "contact": "Kontakt",
     "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
     "copyright": "© 2026 CRMtree. Alle Rechte vorbehalten."
   },
   "pricing": {
@@ -1244,6 +1247,7 @@
     "faq": "FAQ",
     "contact": "Contatti",
     "privacy": "Informativa privacy",
+    "terms": "Termini di servizio",
     "copyright": "© 2026 CRMtree. Tutti i diritti riservati."
   },
   "pricing": {
@@ -1562,6 +1566,7 @@
     "faq": "FAQ",
     "contact": "Contacto",
     "privacy": "Política de privacidad",
+    "terms": "Términos del servicio",
     "copyright": "© 2026 CRMtree. Todos los derechos reservados."
   },
   "pricing": {
@@ -1880,6 +1885,7 @@
     "faq": "FAQ",
     "contact": "Contact",
     "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
     "copyright": "© 2026 CRMtree. Tous droits réservés."
   },
   "pricing": {
@@ -2198,6 +2204,7 @@
     "faq": "Întrebări frecvente",
     "contact": "Contact",
     "privacy": "Politica de confidențialitate",
+    "terms": "Termeni și condiții",
     "copyright": "© 2026 CRMtree. Toate drepturile rezervate."
   },
   "pricing": {
@@ -2516,6 +2523,7 @@
     "faq": "Вопросы",
     "contact": "Контакты",
     "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
     "copyright": "© 2026 CRMtree. Все права защищены."
   },
   "pricing": {
@@ -2834,6 +2842,7 @@
     "faq": "Pogosta vprašanja",
     "contact": "Kontakt",
     "privacy": "Politika zasebnosti",
+    "terms": "Pogoji uporabe",
     "copyright": "© 2026 CRMtree. Vse pravice pridržane."
   },
   "pricing": {
@@ -3152,6 +3161,7 @@
     "faq": "Česta pitanja",
     "contact": "Kontakt",
     "privacy": "Politika privatnosti",
+    "terms": "Uvjeti korištenja",
     "copyright": "© 2026 CRMtree. Sva prava pridržana."
   },
   "pricing": {

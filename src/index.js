@@ -12,9 +12,16 @@
 // unconditionally.
 const SSR_ORIGIN = 'https://app.crmtree.pl';
 
+// Legal pages now live as static files here; the Angular placeholder at
+// /regulamin would otherwise show an outdated "coming soon" text.
+const REDIRECTS = { '/regulamin': '/regulamin.html' };
+
 export default {
   async fetch(request) {
     const url = new URL(request.url);
+    if (REDIRECTS[url.pathname]) {
+      return Response.redirect(new URL(REDIRECTS[url.pathname], url.origin).toString(), 301);
+    }
     const upstreamUrl = new URL(url.pathname + url.search, SSR_ORIGIN);
 
     const headers = new Headers(request.headers);
