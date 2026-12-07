@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRMtree in ChatGPT and Claude - setup guide</title>
+  <meta name="description" content="How to connect CRMtree to ChatGPT and Claude: what the assistant can do, permissions, setup and disconnecting." />
+  <link rel="canonical" href="https://crmtree.pl/ai-assistants.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CRMtree" />
+  <meta property="og:title" content="CRMtree in ChatGPT and Claude - setup guide" />
+  <meta property="og:description" content="How to connect CRMtree to ChatGPT and Claude: what the assistant can do, permissions, setup and disconnecting." />
+  <meta property="og:url" content="https://crmtree.pl/ai-assistants.html" />
+  <meta property="og:locale" content="en_GB" />
+
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .legal { padding: 48px 0 64px; }
+    .legal__inner { max-width: calc(720px + 2 * var(--gutter)); }
+    .legal h1 { font-size: 32px; font-weight: 800; line-height: 1.2; color: var(--ink); margin-bottom: 8px; }
+    .legal .legal__updated { font-size: 14px; color: var(--text-muted); margin-bottom: 40px; }
+    .legal h2 { font-size: 20px; font-weight: 700; line-height: 1.3; color: var(--ink); margin: 36px 0 12px; }
+    .legal p, .legal li { max-width: 45.5em; }
+    .legal p { margin-bottom: 14px; color: var(--text); }
+    .legal ul { margin: 0 0 14px 22px; }
+    .legal li { margin-bottom: 8px; }
+    .legal__box {
+      background: var(--gray-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 20px 24px;
+      margin-bottom: 8px;
+      overflow-wrap: anywhere;
+    }
+    .legal__box p { margin-bottom: 4px; }
+    .legal ol { margin: 0 0 14px 22px; }
+    .legal code { font-size: 14px; background: var(--gray-50); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; overflow-wrap: anywhere; }
+    .legal a { color: var(--brand-text); overflow-wrap: anywhere; }
+    @media (min-width: 768px) { .legal { padding: 56px 0 80px; } .legal h1 { font-size: 34px; } }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="/" class="navbar__logo">
+        <img src="logo-white.webp" alt="CRMtree" class="navbar__logo-img" width="172" height="96" />
+      </a>
+      <a href="/#trial" class="btn btn--primary navbar__cta">Try 14 days free</a>
+      <button type="button" class="navbar__toggle" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu" data-i18n-aria-label="nav.menu_open">
+        <svg class="ic-open" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="ic-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="navbar__menu" id="siteMenu">
+      <nav class="navbar__links" aria-label="Menu">
+        <a href="/#features">Features</a>
+        <a href="/#compare">Comparison</a>
+        <a href="/#security">Security</a>
+        <a href="/#aiact">AI Act</a>
+        <a href="/pricing.html">Pricing</a>
+        <a href="/blog">Blog</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <div class="navbar__right">
+        <a href="https://demo.crmtree.pl/login" class="btn btn--outline-light">Sign in</a>
+        <a href="/#trial" class="btn btn--primary">Try 14 days free</a>
+      </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- GUIDE CONTENT -->
+  <section class="legal">
+    <div class="container legal__inner">
+      <h1>CRMtree in ChatGPT and Claude</h1>
+      <p class="legal__updated">Setup guide · Last updated: 7 December 2026</p>
+      <p>Connect your CRMtree account to ChatGPT (OpenAI) or Claude (Anthropic) and work with your CRM in plain language: check your day, find a lead, add a note after a call or plan the next meeting. The assistant works only with the data you can see in CRMtree and only within the access your company administrator allows.</p>
+
+      <h2>What the assistant can do</h2>
+      <ul>
+        <li><strong>Your day:</strong> today&rsquo;s meetings, calls and tasks, overdue items and your sales figures.</li>
+        <li><strong>Leads:</strong> search leads, open a lead card, create a lead, change its stage or data, add a note.</li>
+        <li><strong>Partners (existing customers):</strong> search partners, open a partner card, update contact or company data, add a note.</li>
+        <li><strong>Calendar:</strong> show activities between two dates, plan a call, meeting or task, move or close it. Nobody is invited when the assistant plans an activity.</li>
+        <li><strong>Projects:</strong> list projects, open a project with its tasks, add a task, move a task to another status.</li>
+        <li><strong>Documents:</strong> search contracts, invoices and other documents by number, parties, dates and status (without file contents).</li>
+      </ul>
+      <p>The assistant cannot delete data and cannot send e-mails or other messages to your customers.</p>
+
+      <h2>Before you start</h2>
+      <ol>
+        <li>Your company needs the <strong>AI assistants</strong> module. It is off by default; ask us at <a href="mailto:crmtree_kontakt@crmtree.pl">crmtree_kontakt@crmtree.pl</a> to turn it on for your company.</li>
+        <li>Your company administrator opens <strong>Settings &rarr; AI assistants</strong> in CRMtree and chooses, for each module (leads, partners, calendar, projects, documents), one of: <em>No access</em>, <em>Read</em> or <em>Read and change</em>.</li>
+        <li>You need your own CRMtree account and a ChatGPT or Claude account.</li>
+      </ol>
+
+      <h2>Connect in ChatGPT</h2>
+      <ol>
+        <li>In ChatGPT, open <strong>Plugins</strong>, search for <strong>CRMtree</strong> and select <strong>Connect</strong>.</li>
+        <li>Sign in to CRMtree with your e-mail and password.</li>
+        <li>Check the consent screen: it lists the modules and the access level. Select <strong>Allow</strong>.</li>
+        <li>In a chat, select CRMtree from the <strong>+</strong> menu and ask, for example: <em>&ldquo;What is on my CRMtree agenda today?&rdquo;</em></li>
+      </ol>
+      <p>ChatGPT asks for your confirmation before the assistant saves anything in CRMtree.</p>
+
+      <h2>Connect in Claude</h2>
+      <ol>
+        <li>In Claude, open <strong>Settings &rarr; Connectors</strong>, find <strong>CRMtree</strong> and select <strong>Connect</strong>.</li>
+        <li>Sign in to CRMtree and select <strong>Allow</strong> on the consent screen.</li>
+        <li>In a chat, make sure CRMtree is turned on in the tools menu and ask your question.</li>
+      </ol>
+
+      <h2>Manual setup</h2>
+      <p>If CRMtree is not listed in your assistant yet, add it as a custom connector with this server address:</p>
+      <div class="legal__box"><p><code>https://app.crmtree.pl/api/mcp</code></p></div>
+      <p>Authentication: OAuth (selected automatically). In Claude Code: <code>claude mcp add --transport http crmtree https://app.crmtree.pl/api/mcp</code></p>
+
+      <h2>Example requests</h2>
+      <ul>
+        <li>&ldquo;What is on my CRMtree agenda today?&rdquo;</li>
+        <li>&ldquo;Find the lead Baltic Freight and summarize its recent activity.&rdquo;</li>
+        <li>&ldquo;Add a note to this lead: the customer asked for annual billing.&rdquo;</li>
+        <li>&ldquo;Schedule a call with this lead tomorrow at 10:00.&rdquo;</li>
+        <li>&ldquo;Show my hot leads in the offer stage.&rdquo;</li>
+      </ul>
+
+      <h2>Permissions and your data</h2>
+      <ul>
+        <li>The assistant sees only what your own CRMtree account sees: a salesperson sees their own leads, a manager sees the team.</li>
+        <li>Data from one company is never available to another company.</li>
+        <li>Each use of the assistant is recorded in the CRMtree event log.</li>
+        <li>Data you work with in a chat is processed by the assistant provider (OpenAI or Anthropic) under its terms. Details: <a href="/privacy-policy.html">Privacy policy, section 9</a>.</li>
+      </ul>
+
+      <h2>Disconnect</h2>
+      <p>Disconnect at any time in CRMtree (<strong>My settings &rarr; AI assistants &rarr; Disconnect</strong>) or in ChatGPT or Claude. Your company administrator can change the access level or turn the module off at any time; the change applies immediately.</p>
+
+      <h2>Help</h2>
+      <p>Questions or problems: <a href="mailto:crmtree_kontakt@crmtree.pl">crmtree_kontakt@crmtree.pl</a> or the <a href="/#contact">contact form</a>.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="/" class="footer__logo"><img src="logo-white.webp" alt="CRMtree" class="footer__logo-img" width="172" height="96" loading="lazy" /></a>
+          <p>CRM for the modern company</p>
+        </div>
+        <div class="footer__cols">
+          <details class="footer__col" open>
+            <summary class="footer__heading">Product</summary>
+            <ul>
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/pricing.html">Pricing</a></li>
+              <li><a href="/#aiact">AI Act</a></li>
+              <li><a href="https://demo.crmtree.pl/login">Sign in</a></li>
+            </ul>
+          </details>
+          <details class="footer__col" open>
+            <summary class="footer__heading">Resources</summary>
+            <ul>
+              <li><a href="/blog">Blog</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </details>
+          <details class="footer__col" open>
+            <summary class="footer__heading">Company</summary>
+            <ul>
+              <li><a href="/#contact">Contact</a></li>
+              <li><a href="/privacy-policy.html">Privacy policy</a></li>
+              <li><a href="/regulamin.html">Terms of service</a></li>
+            </ul>
+          </details>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 CRMtree. All rights reserved.</p>
+        <p class="footer__legal">Owner of the CRMtree brand: Comparme Sp. z o.o. · ul. Herbu Janina 5, 02-972 Warsaw · NIP 5213664910 · REGON 147067912</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
